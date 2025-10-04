@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agricultural Information Hub - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css"/>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+ <!-- Navbar Start -->
+<nav class=" bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="agriculture">
+        <span class="font-bold text-lg whitespace-nowrap">AGRICULTURAL INFORMATION HUB</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="farming.html" class="hover:text-green-600">Farming Guides</a>
+        <a href="crop.html" class="hover:text-green-600">Crop Details</a>
+        <a href="pest.html" class="hover:text-green-600">Pest Control</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+<button id="mobile-menu-btn" aria-label="Open mobile menu" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+  <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+  </svg>
+</button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+
+   <!-- Close Button -->
+<button id="mobile-menu-close" aria-label="Close mobile menu" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+  <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+  </svg>
+</button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="farming.html" class="hover:text-green-600 mobile-link">Farming Guides</a>
+    <a href="crop.html" class="hover:text-green-600 mobile-link">Crop Details</a>
+    <a href="pest.html" class="hover:text-green-600 mobile-link">Pest Control</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+
+
+<!-- ================= HERO SECTION ================= -->
+  <section class="bg-green-50 py-12">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+      
+      <!-- Left: Image -->
+      <div>
+        <img src="img/background.jpg" alt="Farming field" class="rounded-xl shadow-lg">
+      </div>
+      
+      <!-- Right: Text -->
+      <div class="text-center md:text-left">
+        <h1 class="text-4xl font-bold text-green-700 mb-4">
+          Welcome to the Agricultural Information Hub
+        </h1>
+        <p class="text-lg text-gray-700 mb-6">
+          This hub is created to support farmers, students, and researchers with 
+          <span class="font-semibold">farming guides, crop details, and pest control strategies</span>. 
+          Learn best practices and improve your harvest with reliable resources.
+        </p>
+        <a href="farming.html" class="btn bg-green-600 text-white hover:bg-green-700">
+          Explore Farming Guides
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CAROUSEL ================= -->
+ <div class="carousel w-full">
+  <div id="slide1" class="carousel-item relative w-full">
+    <img
+      src="img/farming.webp"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide4" class="btn btn-circle">❮</a>
+      <a href="#slide2" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide2" class="carousel-item relative w-full">
+    <img
+      src="img/crop.webp"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide1" class="btn btn-circle">❮</a>
+      <a href="#slide3" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide3" class="carousel-item relative w-full">
+    <img
+      src="img/pest.jpeg"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide2" class="btn btn-circle">❮</a>
+      <a href="#slide4" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide4" class="carousel-item relative w-full">
+    <img
+      src="/img/contact.jpg"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide3" class="btn btn-circle">❮</a>
+      <a href="#slide1" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+</div>
+
+  <!-- ================= FEATURED CARDS ================= -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <h2 class="text-3xl font-bold text-center text-green-700 mb-10">Featured Sections</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Card 1 -->
+      <div class="card bg-base-100 shadow-md border">
+        <figure><img src="img/farming.webp" alt="Farming Guides"></figure>
+        <div class="card-body">
+          <h3 class="card-title text-green-700">Farming Guides</h3>
+          <p>Step-by-step tutorials on modern farming.</p>
+          <div class="card-actions justify-end">
+            <a href="farming.html" class="btn btn-sm bg-green-600 text-white hover:bg-green-700">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card bg-base-100 shadow-md border">
+        <figure><img src="img/crop.webp" alt="Crop Details"></figure>
+        <div class="card-body">
+          <h3 class="card-title text-green-700">Crop Details</h3>
+          <p>Comprehensive info on major crops.</p>
+          <div class="card-actions justify-end">
+            <a href="crop.html" class="btn btn-sm bg-green-600 text-white hover:bg-green-700">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card bg-base-100 shadow-md border">
+        <figure><img src="img/pest.jpeg" alt="Pest Control"></figure>
+        <div class="card-body">
+          <h3 class="card-title text-green-700">Pest Control</h3>
+          <p>Identify and manage pests effectively.</p>
+          <div class="card-actions justify-end">
+            <a href="pest.html" class="btn btn-sm bg-green-600 text-white hover:bg-green-700">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card bg-base-100 shadow-md border">
+        <figure><img src="img/contact.jpg" alt="Contact Experts"></figure>
+        <div class="card-body">
+          <h3 class="card-title text-green-700">Contact</h3>
+          <p>Ask questions or request information.</p>
+          <div class="card-actions justify-end">
+            <a href="contact.html" class="btn btn-sm bg-green-600 text-white hover:bg-green-700">Contact</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="farming.html" class="link link-hover">Farming Guides</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="script.js"></script>
+</body>
+</html>
